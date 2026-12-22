@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de Desculpas de Natal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎄 Gerador de Desculpas para Não Ir à Ceia</h1>
+
+    <p>Escolha o tipo de desculpa:</p>
+
+    <select id="tipo">
+      <option value="tecnica">Técnica</option>
+      <option value="emocional">Emocional</option>
+      <option value="criativa">Criativa</option>
+      <option value="absurda">Totalmente absurda</option>
+    </select>
+
+    <button onclick="gerarDesculpa()">Gerar desculpa</button>
+
+    <div class="resultado" id="resultado">
+      <p id="texto"></p>
+      <span id="risco"></span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
