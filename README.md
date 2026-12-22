@@ -1,7 +1,7 @@
 <h1>🎄 Christmas Excuse Generator</h1>
 
 A fun and interactive web application that generates random excuses for skipping Christmas dinner. Whether you need a believable reason, an emotional explanation, a creative excuse, or something completely ridiculous, this tool has you covered!
-<hr>
+
 <h2>✨ Features</h2>
 
 Four Excuse Categories:
@@ -30,7 +30,7 @@ Responsive Design: Adapts to different screen sizes, including mobile devices, t
 
 Simple and Intuitive Interface: Easy to use, with no registration or additional setup required.
 <hr>
-<h3>🛠️ <Technologies</h3>
+<h3>🛠️ Technologies</h3>
 
 This project was built using:
 
@@ -44,9 +44,8 @@ No external libraries or frameworks are required.
 <hr>
 <h4>🚀 Live Demo</h4>
 
-Try the application here: <a href="https://henriquerodrigues88.github.io/gerador-de-desculpas/"</a>
-
-Christmas Excuse Generator
+Try the application here:<br> 
+<a href="https://henriquerodrigues88.github.io/gerador-de-desculpas/">Christmas Excuse Generator</a>
 <hr>
 <h5>💻 How to Use</h5>
 
