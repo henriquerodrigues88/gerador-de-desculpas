@@ -44,7 +44,7 @@ No external libraries or frameworks are required.
 
 🚀 Live Demo
 
-Try the application here:
+Try the application here: <a href="https://henriquerodrigues88.github.io/gerador-de-desculpas/"</a>
 
 Christmas Excuse Generator
 
