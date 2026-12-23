@@ -69,7 +69,7 @@ const desculpas = {
     "Minha árvore de Natal caiu e preciso resolver isso.",
     "Fiquei preso em uma conversa infinita.",
     "O clima conspirou contra meus planos.",
-    "Uma renas pediu ajuda e não pude recusar.",
+    "Uma rena pediu ajuda e não pude recusar.",
     "Entrei em modo hibernação involuntário.",
     "Fui surpreendido por um evento cósmico inesperado.",
     "A ceia entrou em conflito com meu destino.",
